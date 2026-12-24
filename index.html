@@ -245,6 +245,14 @@
   .wa-float:hover{transform:scale(1.08)}
   .wa-float svg{width:30px;height:30px}
 
+  /* Promo video */
+  .promo{background:var(--dark);color:#fff}
+  .promo-grid{display:grid;grid-template-columns:1.1fr 340px;gap:60px;align-items:center;max-width:940px;margin-inline:auto}
+  .promo h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 16px}
+  .promo p{color:var(--muted-dark);margin-bottom:26px}
+  .promo video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:#000;box-shadow:0 20px 60px rgba(139,79,216,.35)}
+  @media (max-width:900px){.promo-grid{grid-template-columns:1fr;gap:34px;text-align:center}.promo video{max-width:340px;margin-inline:auto}}
+
   /* Gallery */
   .gallery{display:grid;grid-template-columns:1.5fr .667fr;gap:16px;max-width:1000px;margin-inline:auto}
   .gallery figure{position:relative;border-radius:var(--radius);overflow:hidden;margin:0;background:var(--dark)}
@@ -560,6 +568,21 @@
     <div class="feature reveal"><div class="icon-box"><svg><use href="#i-video"/></svg></div><h3>Live 1:1 Online</h3><p>Personal video sessions from the comfort of your home.</p></div>
     <div class="feature reveal"><div class="icon-box"><svg><use href="#i-clipboard"/></svg></div><h3>Illustrated Ebooks</h3><p>Step-by-step guides with photos to train and eat well at home.</p></div>
     <div class="feature reveal"><div class="icon-box"><svg><use href="#i-heart"/></svg></div><h3>Safe & Gentle</h3><p>Low-impact options that protect your joints, back and pelvic floor.</p></div>
+  </div>
+</section>
+
+<!-- Promo video: to change it, replace videos/kinorafit-coaching.mp4 and images/video-poster.webp -->
+<section class="section promo on-dark" id="video">
+  <div class="container">
+    <div class="promo-grid">
+      <div class="reveal">
+        <span class="eyebrow">Watch the video</span>
+        <h2 class="h-serif">Meet Your Coach</h2>
+        <p>See how 1:1 online coaching with me works. Every session is live, just for you, and costs €20.</p>
+        <a href="#" data-wa="Hello Wael, I watched your video and I would like to book a 1:1 online session (€20)." class="btn btn-primary"><svg><use href="#i-wa"/></svg> Book a session</a>
+      </div>
+      <video class="reveal" controls playsinline preload="none" poster="images/video-poster.webp" width="720" height="1280" aria-label="Kinorafit 1:1 online coaching video with Coach Wael"><source src="videos/kinorafit-coaching.mp4" type="video/mp4"></video>
+    </div>
   </div>
 </section>
 

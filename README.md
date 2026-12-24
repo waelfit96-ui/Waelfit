@@ -54,6 +54,7 @@ You can edit files directly on github.com: open a file, click the pencil icon, m
 | About text | `<!-- About -->` |
 | Prices | `<!-- Pricing -->`; also update the FAQ, the contact form options and `legal.html` → Terms |
 | Gallery photos | `<!-- Gallery -->`, one `<figure>` per photo (`g-wide` = landscape photo, `g-tall` = portrait photo) |
+| Promo video | `<!-- Promo video -->`; the file is `videos/kinorafit-coaching.mp4`, its cover picture is `images/video-poster.webp` |
 | Client reviews | `<!-- Reviews -->`, one `<figure class="testi">` per review |
 | FAQ | `<!-- FAQ -->`, one `<details>` per question |
 | WhatsApp number | Search for `5511985636163` and replace every match |
