@@ -247,9 +247,11 @@
 
   /* Promo video */
   .promo{background:var(--dark);color:#fff}
-  .promo .section-head p{color:var(--muted-dark)}
-  .promo video{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:16/9;margin-inline:auto;border-radius:var(--radius);background:#000;box-shadow:0 20px 60px rgba(139,79,216,.35)}
-  .promo-cta{text-align:center;margin-top:34px}
+  .promo-grid{display:grid;grid-template-columns:1.1fr 340px;gap:60px;align-items:center;max-width:940px;margin-inline:auto}
+  .promo h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0 16px}
+  .promo p{color:var(--muted-dark);margin-bottom:26px}
+  .promo video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:#000;box-shadow:0 20px 60px rgba(139,79,216,.35)}
+  @media (max-width:900px){.promo-grid{grid-template-columns:1fr;gap:34px;text-align:center}.promo video{max-width:340px;margin-inline:auto}}
 
   /* Gallery */
   .gallery{display:grid;grid-template-columns:1.5fr .667fr;gap:16px;max-width:1000px;margin-inline:auto}
@@ -572,13 +574,15 @@
 <!-- Promo video: to change it, replace videos/kinorafit-coaching.mp4 and images/video-poster.webp -->
 <section class="section promo on-dark" id="video">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Watch the video</span>
-      <h2 class="h-serif">Meet Your Coach</h2>
-      <p>See how 1:1 online coaching with me works. Every session is live, just for you, and costs €20.</p>
+    <div class="promo-grid">
+      <div class="reveal">
+        <span class="eyebrow">Watch the video</span>
+        <h2 class="h-serif">Meet Your Coach</h2>
+        <p>See how 1:1 online coaching with me works. Every session is live, just for you, and costs €20.</p>
+        <a href="#" data-wa="Hello Wael, I watched your video and I would like to book a 1:1 online session (€20)." class="btn btn-primary"><svg><use href="#i-wa"/></svg> Book a session</a>
+      </div>
+      <video class="reveal" controls playsinline preload="none" poster="images/video-poster.webp" width="720" height="1280" aria-label="Kinorafit 1:1 online coaching video with Coach Wael"><source src="videos/kinorafit-coaching.mp4?v=2" type="video/mp4"></video>
     </div>
-    <video class="reveal" controls playsinline preload="none" poster="images/video-poster.webp?v=3" width="1280" height="720" aria-label="Kinorafit 1:1 online coaching video with Coach Wael"><source src="videos/kinorafit-coaching.mp4?v=3" type="video/mp4"></video>
-    <div class="promo-cta reveal"><a href="#" data-wa="Hello Wael, I watched your video and I would like to book a 1:1 online session (€20)." class="btn btn-primary"><svg><use href="#i-wa"/></svg> Book a session</a></div>
   </div>
 </section>
 
